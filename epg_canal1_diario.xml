@@ -3,221 +3,6 @@
   <channel id="canal1.cr">
     <display-name lang="es">Canal 1 Costa Rica</display-name>
   </channel>
-  <programme start="20261208000000 -0600" stop="20261208010000 -0600" channel="canal1.cr">
-    <title lang="es">SERIES RETRO</title>
-    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
-Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/201b767f0e88988fbf871117ac949d33.jpg" />
-  </programme>
-  <programme start="20261208010000 -0600" stop="20261208060000 -0600" channel="canal1.cr">
-    <title lang="es">MUSICALES DEL UNO</title>
-    <desc lang="es">MUSICALES DEL UNO – El ritmo que nos conecta
-Disfrute de un espacio dedicado a la música, donde los sonidos, las melodías y los diferentes géneros se unen para ofrecer entretenimiento y momentos especiales.
-Una propuesta para los amantes de la música, con canciones que acompañan generaciones, artistas que dejan huella y ritmos para todos los gustos.
-Déjese llevar por la música y disfrute de una experiencia llena de emociones, recuerdos y entretenimiento.
-Musicales del Uno, la música que inspira, emociona y conecta. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/990beb18bd6b3d777b554a93a0531925.png" />
-  </programme>
-  <programme start="20261208060000 -0600" stop="20261208073000 -0600" channel="canal1.cr">
-    <title lang="es">SANTA MISA</title>
-    <desc lang="es">Santa Misa – Un encuentro con la fe
-Acompáñenos en la celebración de la Santa Misa, un espacio de fe, oración y reflexión espiritual para fortalecer nuestra relación con Dios y renovar la esperanza en nuestros corazones.
-A través de la Eucaristía, compartimos un momento de encuentro con la Palabra del Señor, la oración y la comunión, llevando un mensaje de amor, paz y solidaridad a cada hogar.
-Le invitamos a vivir esta celebración y dedicar un momento a la reflexión espiritual junto a sus seres queridos.
-Santa Misa, un espacio para alimentar el alma y fortalecer la fe. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/9ce5d4b31f13d7bfb34cc01219efbb79.jpg" />
-  </programme>
-  <programme start="20261208073000 -0600" stop="20261208080000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS MATUTINO</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
-Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
-Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/1346b407be3389ec1ea8214dcb4aac37.png" />
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208083000 -0600" channel="canal1.cr">
-    <title lang="es">RT NOTICIAS EN ESPAÑOL</title>
-    <desc lang="es">NOTICIAS RT EN ESPAÑOL | El mundo, en primera plana
-Los acontecimientos que sacuden al mundo, las noticias que generan debate y las historias que marcan la agenda internacional llegan a la pantalla de Canal 1.
-A través de Noticias RT en Español, conozca los principales acontecimientos internacionales, conflictos, decisiones políticas, economía, tecnología y temas de actualidad que impactan a millones de personas.
-Reportajes, entrevistas, análisis y cobertura de los hechos más relevantes, con una mirada internacional sobre lo que sucede alrededor del planeta.
-Porque lo que ocurre en el mundo también importa.
-NOTICIAS RT EN ESPAÑOL. El mundo se informa en Canal 1.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/ebca07d5f50a30e90d3decce7d0004f5.webp" />
-  </programme>
-  <programme start="20261208083000 -0600" stop="20261208093000 -0600" channel="canal1.cr">
-    <title lang="es">COMO HAN PASADO LOS AÑOS</title>
-    <desc lang="es">CÓMO HAN PASADO LOS AÑOS – La música que despierta recuerdos
-Un viaje musical por las canciones, los artistas y las melodías que han marcado generaciones. En Cómo han pasado los Años revivimos esos grandes éxitos que siguen presentes en nuestra memoria y que, con el paso del tiempo, continúan emocionándonos.
-Un espacio para recordar, cantar y reencontrarnos con la música que forma parte de nuestra historia, desde grandes clásicos hasta canciones inolvidables.
-Porque hay canciones que nunca pasan de moda y recuerdos que viven para siempre.
-Cómo han pasado los Años, los mejores recuerdos tienen su canción. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/d61d47f045ba14a612a2a95ee4073a08.png" />
-  </programme>
-  <programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="canal1.cr">
-    <title lang="es">ANIMADOS DEL UNO</title>
-    <desc lang="es">ANIMADOS DEL UNO – ¡La diversión comienza aquí!
-Un espacio lleno de aventuras, fantasía, risas y personajes inolvidables para los más pequeños de la casa. Disfrute de historias que despiertan la imaginación y llenan de alegría cada momento.
-Animados del Uno, diversión para compartir en familia. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/3be52031d9e2316f230967174d6b0f77.png" />
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208103000 -0600" channel="canal1.cr">
-    <title lang="es">ANIMADOS RETRO DEL UNO</title>
-    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
-Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
-La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
-Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/d29ca8c53f212535b2ed7641907126d7.png" />
-  </programme>
-  <programme start="20261208103000 -0600" stop="20261208110000 -0600" channel="canal1.cr">
-    <title lang="es">ANIMADOS REYTRO DEL UNO</title>
-    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
-Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
-La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
-Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica.</desc>
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208120000 -0600" channel="canal1.cr">
-    <title lang="es">EL PROYECTOR DEL UNO</title>
-    <desc lang="es">EL PROYECTOR – Historias que merecen ser vistas
-Prepárese para descubrir el fascinante mundo del cine y el entretenimiento. En El Proyector le acercamos películas, grandes producciones, estrenos, clásicos inolvidables y curiosidades del séptimo arte.
-Un espacio para los amantes del cine, donde cada historia nos invita a emocionarnos, sorprendernos y disfrutar de la magia de la pantalla.
-El Proyector, donde las grandes historias cobran vida. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/d4523f533d4add625701534acf9d522b.png" />
-  </programme>
-  <programme start="20261208120000 -0600" stop="20261208123000 -0600" channel="canal1.cr">
-    <title lang="es">RT NOTICIAS EN ESPAÑOL</title>
-    <desc lang="es">NOTICIAS RT EN ESPAÑOL | El mundo, en primera plana
-Los acontecimientos que sacuden al mundo, las noticias que generan debate y las historias que marcan la agenda internacional llegan a la pantalla de Canal 1.
-A través de Noticias RT en Español, conozca los principales acontecimientos internacionales, conflictos, decisiones políticas, economía, tecnología y temas de actualidad que impactan a millones de personas.
-Reportajes, entrevistas, análisis y cobertura de los hechos más relevantes, con una mirada internacional sobre lo que sucede alrededor del planeta.
-Porque lo que ocurre en el mundo también importa.
-NOTICIAS RT EN ESPAÑOL. El mundo se informa en Canal 1.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/e451f63d2d2abea07a61978427391d15.webp" />
-  </programme>
-  <programme start="20261208123000 -0600" stop="20261208130000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO DEPORTES</title>
-    <desc lang="es">Primero Deportes – La pasión por el deporte
-Primero Deportes es el espacio deportivo de Canal 1 Costa Rica, donde encontrará la información más relevante del acontecer deportivo nacional e internacional.
-Noticias, resultados, análisis, entrevistas, estadísticas y cobertura de las principales disciplinas deportivas, con información actualizada y las historias que marcan la jornada.
-Vivimos la pasión del deporte y llevamos hasta usted los acontecimientos que hacen noticia dentro y fuera de nuestras fronteras.
-Primero Deportes, donde el deporte es noticia. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/ed08c6eb39c581b8da777f84240c844e.png" />
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208133000 -0600" channel="canal1.cr">
-    <title lang="es">SERIES RETRO</title>
-    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
-Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/9707ef6aebb3796f58cde7a0073c80c3.jpg" />
-  </programme>
-  <programme start="20261208133000 -0600" stop="20261208140000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS MERIDIANO</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
-Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
-Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/22f8bf06329468d79079f59af3ceaaa8.png" />
-  </programme>
-  <programme start="20261208140000 -0600" stop="20261208150000 -0600" channel="canal1.cr">
-    <title lang="es">DRAMAS</title>
-    <desc lang="es">DRAMAS – Historias que llegan al corazón
-Disfrute de emocionantes historias llenas de amor, pasión, intriga y suspenso. Una selección de grandes producciones que cautivan con personajes inolvidables, giros inesperados y relatos que despiertan toda clase de emociones.
-Cada historia tiene algo que contar y cada capítulo una nueva sorpresa.
-Dramas, emociones que se viven en cada historia. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/9515ea0330c66ae4924efc323b2534b7.png" />
-  </programme>
-  <programme start="20261208150000 -0600" stop="20261208160000 -0600" channel="canal1.cr">
-    <title lang="es">SERIES RETRO</title>
-    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
-Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/617771afdb1a6236c309b831fc42e15f.jpg" />
-  </programme>
-  <programme start="20261208160000 -0600" stop="20261208163000 -0600" channel="canal1.cr">
-    <title lang="es">ANIMAOS RETRO</title>
-    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
-Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
-La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
-Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/34880d99c397306dd17cc25d61181a70.png" />
-  </programme>
-  <programme start="20261208163000 -0600" stop="20261208170000 -0600" channel="canal1.cr">
-    <title lang="es">ANIMADOS RETRO</title>
-    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
-Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
-La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
-Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica</desc>
-  </programme>
-  <programme start="20261208170000 -0600" stop="20261208180000 -0600" channel="canal1.cr">
-    <title lang="es">COMO HAN PASADO LOS AÑOS</title>
-    <desc lang="es">CÓMO HAN PASADO LOS AÑOS – La música que despierta recuerdos
-Un viaje musical por las canciones, los artistas y las melodías que han marcado generaciones. En Cómo han pasado los Años revivimos esos grandes éxitos que siguen presentes en nuestra memoria y que, con el paso del tiempo, continúan emocionándonos.
-Un espacio para recordar, cantar y reencontrarnos con la música que forma parte de nuestra historia, desde grandes clásicos hasta canciones inolvidables.
-Porque hay canciones que nunca pasan de moda y recuerdos que viven para siempre.
-Cómo han pasado los Años, los mejores recuerdos tienen su canción. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/161bb922d17b55cad33fdeb2b347c470.png" />
-  </programme>
-  <programme start="20261208180000 -0600" stop="20261208190000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS ESTELAR</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
-Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
-Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/4b1d78139024279b141f69be7da4b2a6.png" />
-  </programme>
-  <programme start="20261208190000 -0600" stop="20261208193000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS VESPERTINA</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/e840083a7a66f6eb69e9fd10b6bf71e3.png" />
-  </programme>
-  <programme start="20261208193000 -0600" stop="20261208200000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS VESPERTINAS</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/57f85df3576695ed1abfc6ca61d427e0.png" />
-  </programme>
-  <programme start="20261208200000 -0600" stop="20261208203000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO DEPORTES</title>
-    <desc lang="es">Primero Deportes – La pasión por el deporte
-Primero Deportes es el espacio deportivo de Canal 1 Costa Rica, donde encontrará la información más relevante del acontecer deportivo nacional e internacional.
-Noticias, resultados, análisis, entrevistas, estadísticas y cobertura de las principales disciplinas deportivas, con información actualizada y las historias que marcan la jornada.
-Vivimos la pasión del deporte y llevamos hasta usted los acontecimientos que hacen noticia dentro y fuera de nuestras fronteras.
-Primero Deportes, donde el deporte es noticia. Por Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/17be0f83fa750105e851332aa168880c.png" />
-  </programme>
-  <programme start="20261208203000 -0600" stop="20261208210000 -0600" channel="canal1.cr">
-    <title lang="es">SERIES RETRO</title>
-    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
-Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/b709be558938500b852f8f116f442daf.jpg" />
-  </programme>
-  <programme start="20261208210000 -0600" stop="20261208220000 -0600" channel="canal1.cr">
-    <title lang="es">PRIMERO NOTICIAS VESPERTINAS</title>
-    <desc lang="es">Primero Noticias – Información que importa
-Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
-Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
-Sintonice nuestras cuatro ediciones informativas</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/74b762a18b7e497a07aa60921a649346.png" />
-  </programme>
-  <programme start="20261208220000 -0600" stop="20261208230000 -0600" channel="canal1.cr">
-    <title lang="es">SERIES RETRO</title>
-    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
-Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/8e1b1e52cd332318dfe478cb83193109.jpg" />
-  </programme>
-  <programme start="20261208230000 -0600" stop="20261209000000 -0600" channel="canal1.cr">
-    <title lang="es">CGTN NOTICIAS EN ESPAÑOL</title>
-    <desc lang="es">CGTN EN ESPAÑOL – El mundo en perspectiva
-Conozca los acontecimientos que marcan la agenda internacional a través de CGTN en Español, un espacio informativo dedicado a acercarle las noticias más relevantes de China y del mundo.
-Actualidad, política, economía, tecnología, cultura y desarrollo internacional se unen en una cobertura que permite conocer los principales acontecimientos globales y comprender los cambios que transforman nuestra sociedad.
-Descubra otras perspectivas sobre los hechos que hacen noticia, con reportajes, entrevistas y contenidos informativos desde diferentes rincones del planeta.
-CGTN en Español, una mirada global a la actualidad. Ahora en Canal 1 Costa Rica.</desc>
-    <icon src="https://canal1cr.com/Guiatv/uploads/8f7b1b7575c4edd9c9bb70e658a9802a.webp" />
-  </programme>
   <programme start="20261209000000 -0600" stop="20261209010000 -0600" channel="canal1.cr">
     <title lang="es">SERIES RETRO</title>
     <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
@@ -626,5 +411,224 @@ Actualidad, política, economía, tecnología, cultura y desarrollo internaciona
 Descubra otras perspectivas sobre los hechos que hacen noticia, con reportajes, entrevistas y contenidos informativos desde diferentes rincones del planeta.
 CGTN en Español, una mirada global a la actualidad. Ahora en Canal 1 Costa Rica.</desc>
     <icon src="https://canal1cr.com/Guiatv/uploads/340be3f1150a5cccdb2ecc4016227275.webp" />
+  </programme>
+  <programme start="20261211000000 -0600" stop="20261211010000 -0600" channel="canal1.cr">
+    <title lang="es">SERIES RETRO</title>
+    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
+Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/c72a7fce0e4910bbd0981db3103121a1.jpg" />
+  </programme>
+  <programme start="20261211010000 -0600" stop="20261211060000 -0600" channel="canal1.cr">
+    <title lang="es">MUSICALES DEL UNO</title>
+    <desc lang="es">MUSICALES DEL UNO – El ritmo que nos conecta
+Disfrute de un espacio dedicado a la música, donde los sonidos, las melodías y los diferentes géneros se unen para ofrecer entretenimiento y momentos especiales.
+Una propuesta para los amantes de la música, con canciones que acompañan generaciones, artistas que dejan huella y ritmos para todos los gustos.
+Déjese llevar por la música y disfrute de una experiencia llena de emociones, recuerdos y entretenimiento.
+Musicales del Uno, la música que inspira, emociona y conecta. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/295080a9a824261ef7fedbdd4eb1e0eb.png" />
+  </programme>
+  <programme start="20261211060000 -0600" stop="20261211073000 -0600" channel="canal1.cr">
+    <title lang="es">SANTA MISA</title>
+    <desc lang="es">Santa Misa – Un encuentro con la fe
+Acompáñenos en la celebración de la Santa Misa, un espacio de fe, oración y reflexión espiritual para fortalecer nuestra relación con Dios y renovar la esperanza en nuestros corazones.
+A través de la Eucaristía, compartimos un momento de encuentro con la Palabra del Señor, la oración y la comunión, llevando un mensaje de amor, paz y solidaridad a cada hogar.
+Le invitamos a vivir esta celebración y dedicar un momento a la reflexión espiritual junto a sus seres queridos.
+Santa Misa, un espacio para alimentar el alma y fortalecer la fe. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/992b1020217dad16882d900149d25b8a.jpg" />
+  </programme>
+  <programme start="20261211073000 -0600" stop="20261211080000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICIAS MATUTINO</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
+Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
+Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/b084ee7956b208b89cbca19be3bb3d8a.png" />
+  </programme>
+  <programme start="20261211080000 -0600" stop="20261211083000 -0600" channel="canal1.cr">
+    <title lang="es">RT NOTICIAS EN ESPAÑOL</title>
+    <desc lang="es">NOTICIAS RT EN ESPAÑOL | El mundo, en primera plana
+Los acontecimientos que sacuden al mundo, las noticias que generan debate y las historias que marcan la agenda internacional llegan a la pantalla de Canal 1.
+A través de Noticias RT en Español, conozca los principales acontecimientos internacionales, conflictos, decisiones políticas, economía, tecnología y temas de actualidad que impactan a millones de personas.
+Reportajes, entrevistas, análisis y cobertura de los hechos más relevantes, con una mirada internacional sobre lo que sucede alrededor del planeta.
+Porque lo que ocurre en el mundo también importa.
+NOTICIAS RT EN ESPAÑOL. El mundo se informa en Canal 1.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/5a1f8ca36b959791f6b404ecd243e0af.webp" />
+  </programme>
+  <programme start="20261211083000 -0600" stop="20261211090000 -0600" channel="canal1.cr">
+    <title lang="es">COMO HAN PASADO LOS AÑOS</title>
+    <desc lang="es">CÓMO HAN PASADO LOS AÑOS – La música que despierta recuerdos
+Un viaje musical por las canciones, los artistas y las melodías que han marcado generaciones. En Cómo han pasado los Años revivimos esos grandes éxitos que siguen presentes en nuestra memoria y que, con el paso del tiempo, continúan emocionándonos.
+Un espacio para recordar, cantar y reencontrarnos con la música que forma parte de nuestra historia, desde grandes clásicos hasta canciones inolvidables.
+Porque hay canciones que nunca pasan de moda y recuerdos que viven para siempre.
+Cómo han pasado los Años, los mejores recuerdos tienen su canción. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/46b2f8594341d78807c4f963335a1887.png" />
+  </programme>
+  <programme start="20261211090000 -0600" stop="20261211093000 -0600" channel="canal1.cr">
+    <title lang="es">COMO HAN PSADO LOS AÑOS</title>
+    <desc lang="es">CÓMO HAN PASADO LOS AÑOS – La música que despierta recuerdos
+Un viaje musical por las canciones, los artistas y las melodías que han marcado generaciones. En Cómo han pasado los Años revivimos esos grandes éxitos que siguen presentes en nuestra memoria y que, con el paso del tiempo, continúan emocionándonos.
+Un espacio para recordar, cantar y reencontrarnos con la música que forma parte de nuestra historia, desde grandes clásicos hasta canciones inolvidables.
+Porque hay canciones que nunca pasan de moda y recuerdos que viven para siempre.
+Cómo han pasado los Años, los mejores recuerdos tienen su canción. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/f61e3047d823891d420a7dfcd516c52f.png" />
+  </programme>
+  <programme start="20261211093000 -0600" stop="20261211100000 -0600" channel="canal1.cr">
+    <title lang="es">ANIMADOS DEL UNO</title>
+    <desc lang="es">ANIMADOS DEL UNO – ¡La diversión comienza aquí!
+Un espacio lleno de aventuras, fantasía, risas y personajes inolvidables para los más pequeños de la casa. Disfrute de historias que despiertan la imaginación y llenan de alegría cada momento.
+Animados del Uno, diversión para compartir en familia. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/cc160849243ed3f8a22af9877f6d70de.png" />
+  </programme>
+  <programme start="20261211100000 -0600" stop="20261211110000 -0600" channel="canal1.cr">
+    <title lang="es">ANIMADOS RETRO DEL UNO</title>
+    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
+Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
+La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
+Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/9a3d3a3d2f6a0e2385f296ea49663d25.png" />
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211120000 -0600" channel="canal1.cr">
+    <title lang="es">EL PROYECTOR DEL UNO</title>
+    <desc lang="es">EL PROYECTOR – Historias que merecen ser vistas
+Prepárese para descubrir el fascinante mundo del cine y el entretenimiento. En El Proyector le acercamos películas, grandes producciones, estrenos, clásicos inolvidables y curiosidades del séptimo arte.
+Un espacio para los amantes del cine, donde cada historia nos invita a emocionarnos, sorprendernos y disfrutar de la magia de la pantalla.
+El Proyector, donde las grandes historias cobran vida. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/576705c123af6c5847bf0a1ccd62c389.png" />
+  </programme>
+  <programme start="20261211120000 -0600" stop="20261211123000 -0600" channel="canal1.cr">
+    <title lang="es">RT NOTICIAS EN ESPAÑOL</title>
+    <desc lang="es">NOTICIAS RT EN ESPAÑOL | El mundo, en primera plana
+Los acontecimientos que sacuden al mundo, las noticias que generan debate y las historias que marcan la agenda internacional llegan a la pantalla de Canal 1.
+A través de Noticias RT en Español, conozca los principales acontecimientos internacionales, conflictos, decisiones políticas, economía, tecnología y temas de actualidad que impactan a millones de personas.
+Reportajes, entrevistas, análisis y cobertura de los hechos más relevantes, con una mirada internacional sobre lo que sucede alrededor del planeta.
+Porque lo que ocurre en el mundo también importa.
+NOTICIAS RT EN ESPAÑOL. El mundo se informa en Canal 1.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/a250f80901e983aa1812852b862cc25b.webp" />
+  </programme>
+  <programme start="20261211123000 -0600" stop="20261211130000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO DEPORTES</title>
+    <desc lang="es">Primero Deportes – La pasión por el deporte
+Primero Deportes es el espacio deportivo de Canal 1 Costa Rica, donde encontrará la información más relevante del acontecer deportivo nacional e internacional.
+Noticias, resultados, análisis, entrevistas, estadísticas y cobertura de las principales disciplinas deportivas, con información actualizada y las historias que marcan la jornada.
+Vivimos la pasión del deporte y llevamos hasta usted los acontecimientos que hacen noticia dentro y fuera de nuestras fronteras.
+Primero Deportes, donde el deporte es noticia. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/6c5975da523e38f117516603b718db1d.png" />
+  </programme>
+  <programme start="20261211130000 -0600" stop="20261211133000 -0600" channel="canal1.cr">
+    <title lang="es">SERIES RETRO</title>
+    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
+Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/c4d64e9f9898be9667f6cf2b63f05b3e.jpg" />
+  </programme>
+  <programme start="20261211133000 -0600" stop="20261211140000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICIAS MERIDIANO</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
+Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
+Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/91fff9e2f5e7bc44ed3ac123ea2f9221.png" />
+  </programme>
+  <programme start="20261211140000 -0600" stop="20261211150000 -0600" channel="canal1.cr">
+    <title lang="es">DRAMAS</title>
+    <desc lang="es">DRAMAS – Historias que llegan al corazón
+Disfrute de emocionantes historias llenas de amor, pasión, intriga y suspenso. Una selección de grandes producciones que cautivan con personajes inolvidables, giros inesperados y relatos que despiertan toda clase de emociones.
+Cada historia tiene algo que contar y cada capítulo una nueva sorpresa.
+Dramas, emociones que se viven en cada historia. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/75e24fab6cee2f01807875a80a5b3952.png" />
+  </programme>
+  <programme start="20261211150000 -0600" stop="20261211160000 -0600" channel="canal1.cr">
+    <title lang="es">SERIES RETRO</title>
+    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
+Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/ec9c2b3c7e9900da4766ee934d376007.jpg" />
+  </programme>
+  <programme start="20261211160000 -0600" stop="20261211170000 -0600" channel="canal1.cr">
+    <title lang="es">ANIMADOS RETRO</title>
+    <desc lang="es">ANIMADOS RETRO DEL UNO – ¡La nostalgia también se disfruta!
+Reviva la magia de la televisión y los dibujos animados que marcaron generaciones. Un espacio para recordar grandes historias, personajes inolvidables y aventuras que siguen conquistando corazones.
+La diversión de ayer vuelve a la pantalla para compartirla con toda la familia.
+Animados Retro del Uno, los recuerdos de siempre vuelven a vivir. Por Canal 1 Costa Rica</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/0dba16206e850687dc331a80e684f4c2.png" />
+  </programme>
+  <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="canal1.cr">
+    <title lang="es">COMO HAN PASADO LOS AÑOS</title>
+    <desc lang="es">CÓMO HAN PASADO LOS AÑOS – La música que despierta recuerdos
+Un viaje musical por las canciones, los artistas y las melodías que han marcado generaciones. En Cómo han pasado los Años revivimos esos grandes éxitos que siguen presentes en nuestra memoria y que, con el paso del tiempo, continúan emocionándonos.
+Un espacio para recordar, cantar y reencontrarnos con la música que forma parte de nuestra historia, desde grandes clásicos hasta canciones inolvidables.
+Porque hay canciones que nunca pasan de moda y recuerdos que viven para siempre.
+Cómo han pasado los Años, los mejores recuerdos tienen su canción. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/2344e8f0664b73e98d0bc43777fe6ac3.png" />
+  </programme>
+  <programme start="20261211180000 -0600" stop="20261211183000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICIAS ESTELAR</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
+Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
+Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/2961bd592d931a424516d74148b95b79.png" />
+  </programme>
+  <programme start="20261211183000 -0600" stop="20261211190000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICAS ESTELAR</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
+Nuestro compromiso es ofrecerle información veraz, oportuna y de interés público, con una cobertura periodística cercana a la realidad de los costarricenses.
+Primero Noticias, la información primero. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/66859fa4c1845d6965a8dedf8e9e188a.png" />
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211193000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICIAS VESPERTINAS</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/6d7ce3f8fb1d8494ec2086f4b558252f.png" />
+  </programme>
+  <programme start="20261211193000 -0600" stop="20261211200000 -0600" channel="canal1.cr">
+    <title lang="es">P´RIMERO NOTICIAS VESPERTINAS</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/e6b5cf3a5a8f7cc7c4518e5cdc646654.png" />
+  </programme>
+  <programme start="20261211200000 -0600" stop="20261211203000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO DEPORTES</title>
+    <desc lang="es">Primero Deportes – La pasión por el deporte
+Primero Deportes es el espacio deportivo de Canal 1 Costa Rica, donde encontrará la información más relevante del acontecer deportivo nacional e internacional.
+Noticias, resultados, análisis, entrevistas, estadísticas y cobertura de las principales disciplinas deportivas, con información actualizada y las historias que marcan la jornada.
+Vivimos la pasión del deporte y llevamos hasta usted los acontecimientos que hacen noticia dentro y fuera de nuestras fronteras.
+Primero Deportes, donde el deporte es noticia. Por Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/be416128b8805a1786f1d76d33c36682.png" />
+  </programme>
+  <programme start="20261211203000 -0600" stop="20261211210000 -0600" channel="canal1.cr">
+    <title lang="es">SERIES RETRO</title>
+    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
+Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/834a7ddc056b6bb95f42e61ffc9a24f6.jpg" />
+  </programme>
+  <programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="canal1.cr">
+    <title lang="es">PRIMERO NOTICIAS VESPERTINAS</title>
+    <desc lang="es">Primero Noticias – Información que importa
+Manténgase informado con Primero Noticias, el espacio informativo de Canal 1 Costa Rica que le presenta los acontecimientos más importantes del país y el mundo.
+Le acompañamos con información actualizada, cobertura de última hora, noticias nacionales e internacionales, sucesos, política, economía, deportes y los temas que marcan la agenda informativa.
+Sintonice nuestras cuatro ediciones informativas</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/ba624c596eab0551c32de096c3cd9621.png" />
+  </programme>
+  <programme start="20261211220000 -0600" stop="20261211230000 -0600" channel="canal1.cr">
+    <title lang="es">SERIES RETRO</title>
+    <desc lang="es">🎬 ¡Viaja en el tiempo con nosotros!
+Revive los mejores momentos de la televisión clásica. En esta sección nos sumergimos en las series retro que marcaron nuestra infancia y juventud, recordamos sus episodios más icónicos, curiosidades detrás de cámaras y el impacto cultural que aún perdura.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/8a3ae946d3b85ccc03798058a350e9d3.jpg" />
+  </programme>
+  <programme start="20261211230000 -0600" stop="20261212000000 -0600" channel="canal1.cr">
+    <title lang="es">NOTICIAS CGTN EN ESPAÑOL</title>
+    <desc lang="es">CGTN EN ESPAÑOL – El mundo en perspectiva
+Conozca los acontecimientos que marcan la agenda internacional a través de CGTN en Español, un espacio informativo dedicado a acercarle las noticias más relevantes de China y del mundo.
+Actualidad, política, economía, tecnología, cultura y desarrollo internacional se unen en una cobertura que permite conocer los principales acontecimientos globales y comprender los cambios que transforman nuestra sociedad.
+Descubra otras perspectivas sobre los hechos que hacen noticia, con reportajes, entrevistas y contenidos informativos desde diferentes rincones del planeta.
+CGTN en Español, una mirada global a la actualidad. Ahora en Canal 1 Costa Rica.</desc>
+    <icon src="https://canal1cr.com/Guiatv/uploads/b64925f54958b1f7957e1b06b42a4270.webp" />
   </programme>
 </tv>
